@@ -26,18 +26,7 @@ export default function Navbar() {
         transition={{ delay: 3.2, duration: 0.8, ease: 'easeOut' }}
         className="fixed top-6 left-1/2 -translate-x-1/2 z-[60] px-4 md:px-6 py-3 glass-morphism rounded-full flex items-center justify-between w-[90vw] md:w-auto md:gap-8 shadow-2xl"
       >
-        <Link href="#about" className="flex items-center group">
-          <Image 
-            src="/images/finkar_brand.png" 
-            alt="Logo" 
-            width={80} 
-            height={24}
-            priority
-            className="group-hover:scale-110 transition-transform object-contain"
-          />
-        </Link>
 
-        <div className="hidden md:block h-4 w-[1px] bg-white/10" />
 
         <div className="hidden md:flex items-center gap-6">
           {navItems.map((item) => (
