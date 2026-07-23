@@ -28,11 +28,12 @@ export default function Navbar() {
       >
         <Link href="#about" className="flex items-center group">
           <Image 
-            src="/images/logo.png" 
+            src="/images/finkar_brand.png" 
             alt="Logo" 
             width={80} 
-            height={24} 
-            className="group-hover:scale-110 transition-transform h-6 w-auto"
+            height={24}
+            priority
+            className="group-hover:scale-110 transition-transform object-contain"
           />
         </Link>
 
@@ -44,7 +45,7 @@ export default function Navbar() {
               key={item.name}
               href={item.href}
               target={item.href.startsWith('#') ? undefined : "_blank"}
-              className="flex items-center gap-2 text-sm font-medium text-white/60 hover:text-[#00F2FF] transition-colors group"
+              className="flex items-center gap-2 text-sm font-medium text-white/60 hover:text-[#00F2FF] transition-colors group whitespace-nowrap"
             >
               <item.icon className="w-4 h-4 group-hover:animate-pulse" />
               {item.name}
