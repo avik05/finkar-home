@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Shield, Newspaper, Gamepad2, Layers } from 'lucide-react';
+import { Shield, Newspaper, Gamepad2, Layers, Wrench } from 'lucide-react';
 import Link from 'next/link';
 
 export default function Navbar() {
@@ -9,6 +9,7 @@ export default function Navbar() {
     { name: 'Dashboard', icon: Shield, href: 'https://getfinkar.com' },
     { name: 'News', icon: Newspaper, href: 'https://news.getfinkar.com' },
     { name: 'Games', icon: Gamepad2, href: 'https://games.getfinkar.com' },
+    { name: 'Tools', icon: Wrench, href: 'https://tools.getfinkar.com' },
   ];
 
   return (
@@ -18,12 +19,12 @@ export default function Navbar() {
       transition={{ delay: 3.2, duration: 0.8, ease: 'easeOut' }}
       className="fixed top-6 left-1/2 -translate-x-1/2 z-50 px-6 py-3 glass-morphism rounded-full flex items-center gap-8"
     >
-      <Link href="/" className="flex items-center gap-2 group">
+      <Link href="#about" className="flex items-center gap-2 group">
         <div className="w-8 h-8 bg-[#00F2FF] rounded-lg flex items-center justify-center shadow-[0_0_15px_rgba(0,242,255,0.5)] group-hover:scale-110 transition-transform">
           <Layers className="w-5 h-5 text-[#030303]" />
         </div>
         <span className="font-bold tracking-tighter text-lg bg-clip-text text-transparent bg-gradient-to-r from-white to-white/50">
-          FINKAR
+          AVIK
         </span>
       </Link>
 

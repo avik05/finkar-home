@@ -2,7 +2,7 @@
 
 import { motion, useScroll, useTransform, AnimatePresence } from 'framer-motion';
 import { useRef, useState, useEffect } from 'react';
-import { ExternalLink, ChevronRight, Zap, Shield, Gamepad2 } from 'lucide-react';
+import { ExternalLink, ChevronRight, Zap, Shield, Gamepad2, Wrench } from 'lucide-react';
 import Link from 'next/link';
 
 const WORLDS = [
@@ -35,6 +35,16 @@ const WORLDS = [
     icon: Gamepad2,
     href: 'https://games.getfinkar.com',
     stats: ['Central Bank Sim', 'Valuation Engine', 'Strategic Duel']
+  },
+  {
+    id: 'tools',
+    title: 'Finकर Tools',
+    description: 'A suite of advanced financial utilities and calculators for precise decision making and quantitative analysis.',
+    images: ['/images/tools_1.png', '/images/tools_2.png'],
+    color: '#FF0055',
+    icon: Wrench,
+    href: 'https://tools.getfinkar.com',
+    stats: ['Calculators', 'Quant Utilities', 'Analytics']
   }
 ];
 

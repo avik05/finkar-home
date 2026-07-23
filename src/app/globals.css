@@ -88,3 +88,7 @@ a, button, [role="button"], .cursor-pointer {
 .animate-pulse-glow {
   animation: pulse-glow 4s ease-in-out infinite;
 }
+
+@keyframes shimmer {
+  100% { transform: translateX(150%); }
+}
