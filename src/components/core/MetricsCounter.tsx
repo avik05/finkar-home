@@ -31,15 +31,14 @@ function AnimatedNumber({ value }: { value: number }) {
 const stats = [
   { label: 'Products Built', value: 4, suffix: '' },
   { label: 'Finance Tools', value: 20, suffix: '+' },
-  { label: 'Months Experience', value: 12, suffix: '+' },
-  { label: 'Cups of Coffee', value: 500, suffix: '+' },
+  { label: 'Finance Games', value: 12, suffix: '' },
 ];
 
 export default function MetricsCounter() {
   return (
     <section className="py-24 relative z-10 border-t border-white/5 bg-gradient-to-b from-[#030303] to-transparent">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4">
+      <div className="max-w-5xl mx-auto px-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {stats.map((stat, i) => (
             <motion.div
               key={stat.label}

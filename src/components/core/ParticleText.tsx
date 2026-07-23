@@ -219,7 +219,7 @@ export default function ParticleText({ segments, fontSize, className = "" }: Par
   return (
     <canvas 
       ref={canvasRef} 
-      className={`cursor-default block mx-auto ${className}`}
+      className={`cursor-default block mx-auto max-w-[90vw] md:max-w-none h-auto object-contain ${className}`}
     />
   );
 }

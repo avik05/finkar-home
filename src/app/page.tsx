@@ -137,12 +137,7 @@ export default function Home() {
             className="flex flex-wrap justify-center gap-8 pt-10"
           >
 
-            <Magnetic strength={0.2}>
-              <Link href="#products" className="px-12 py-6 glass text-white font-black rounded-2xl border border-white/10 hover:border-white/30 hover:bg-white/5 transition-all flex items-center justify-center gap-4 uppercase text-xs tracking-[0.3em] group">
-                MANIFESTO
-                <ChevronRight className="w-5 h-5 group-hover:translate-x-2 transition-transform" />
-              </Link>
-            </Magnetic>
+
           </motion.div>
         </motion.div>
 
@@ -190,7 +185,7 @@ export default function Home() {
               </Magnetic>
               
               <div className="space-y-4 text-center lg:text-left">
-                <h2 className="text-4xl md:text-5xl font-black tracking-tighter uppercase leading-tight">
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tighter uppercase leading-tight">
                   <GlitchText text="Avik Majumdar" />
                 </h2>
                 <div className="flex items-center justify-center lg:justify-start gap-4 flex-wrap">
@@ -226,7 +221,7 @@ export default function Home() {
                 <a 
                   href="/Avik_Majumdar_Resume.pdf" 
                   download 
-                  className="group relative inline-flex items-center gap-3 px-8 py-4 bg-[#00F2FF]/10 text-[#00F2FF] border border-[#00F2FF]/30 rounded-full font-bold uppercase tracking-wider text-sm overflow-hidden cursor-hover transition-all hover:bg-[#00F2FF]/20 hover:border-[#00F2FF]/60 hover:shadow-[0_0_20px_rgba(0,242,255,0.3)]"
+                  className="group relative w-full md:w-auto justify-center inline-flex items-center gap-3 px-8 py-4 bg-[#00F2FF]/10 text-[#00F2FF] border border-[#00F2FF]/30 rounded-full font-bold uppercase tracking-wider text-sm overflow-hidden cursor-hover transition-all hover:bg-[#00F2FF]/20 hover:border-[#00F2FF]/60 hover:shadow-[0_0_20px_rgba(0,242,255,0.3)]"
                 >
                   <span className="relative z-10">Download CV</span>
                   <Download className="w-4 h-4 relative z-10 group-hover:translate-y-1 transition-transform" />
@@ -306,13 +301,13 @@ export default function Home() {
       <footer className="relative h-[80vh] bg-transparent" style={{ clipPath: "polygon(0% 0, 100% 0%, 100% 100%, 0 100%)" }}>
         <div className="fixed bottom-0 h-[80vh] w-full bg-[#030303] border-t border-white/5 flex flex-col items-center justify-center -z-10">
           <div className="text-center px-6">
-            <h2 className="text-6xl md:text-8xl lg:text-[10rem] font-black tracking-tighter uppercase leading-none mb-8 text-transparent bg-clip-text bg-gradient-to-b from-white to-white/10">
+            <h2 className="text-5xl md:text-8xl lg:text-[10rem] font-black tracking-tighter uppercase leading-none mb-8 text-transparent bg-clip-text bg-gradient-to-b from-white to-white/10">
               Let's Build<br />Something
             </h2>
             <div className="flex justify-center gap-6">
               <Link 
                 href="mailto:avik.dm284018@greatlakes.edu.in"
-                className="group relative px-8 py-4 bg-[#00F2FF]/10 text-[#00F2FF] border border-[#00F2FF]/30 rounded-full font-bold uppercase tracking-wider text-sm overflow-hidden cursor-hover transition-all hover:bg-[#00F2FF]/20 hover:border-[#00F2FF]/60"
+                className="group w-full sm:w-auto justify-center relative px-8 py-4 bg-[#00F2FF]/10 text-[#00F2FF] border border-[#00F2FF]/30 rounded-full font-bold uppercase tracking-wider text-sm overflow-hidden cursor-hover transition-all hover:bg-[#00F2FF]/20 hover:border-[#00F2FF]/60"
               >
                 <span className="relative z-10">Get In Touch</span>
                 <div className="absolute inset-0 h-full w-full bg-gradient-to-r from-transparent via-[#00F2FF]/10 to-transparent -translate-x-[150%] group-hover:animate-[shimmer_1.5s_infinite]" />

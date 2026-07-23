@@ -52,7 +52,7 @@ export default function Timeline() {
   const lineHeight = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
 
   return (
-    <section className="py-32 relative z-10" ref={containerRef}>
+    <section id="timeline" className="py-32 relative z-10" ref={containerRef}>
       <div className="max-w-4xl mx-auto px-6 relative">
         
         {/* Section Header */}

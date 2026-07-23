@@ -16,7 +16,7 @@ const hindiFont = Noto_Sans_Devanagari({
 });
 
 export const metadata: Metadata = {
-  title: "Finkar | The Future of Personal Finance",
+  title: "Avik Majumdar | Finkar",
   description: "Enter the Finkar ecosystem. A high-tech portal for precision finance dashboard, real-time news, and strategy-based games.",
 };
 
