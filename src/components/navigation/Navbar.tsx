@@ -11,7 +11,7 @@ export default function Navbar() {
 
   const navItems = [
     { name: 'About me', icon: User, href: '#about' },
-    { name: 'Timeline', icon: Clock, href: '#timeline' },
+    // { name: 'Timeline', icon: Clock, href: '#timeline' },
     { name: 'Dashboard', icon: Shield, href: 'https://getfinkar.com' },
     { name: 'News', icon: Newspaper, href: 'https://news.getfinkar.com' },
     { name: 'Games', icon: Gamepad2, href: 'https://games.getfinkar.com' },

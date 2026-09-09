@@ -3,16 +3,24 @@
 import { useRef, ReactNode } from 'react';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 
-export default function TiltCard({ children, className = "" }: { children: ReactNode, className?: string }) {
+export default function TiltCard({ 
+  children, 
+  className = "",
+  maxTilt = 4,
+}: { 
+  children: ReactNode; 
+  className?: string;
+  maxTilt?: number;
+}) {
   const ref = useRef<HTMLDivElement>(null);
   const x = useMotionValue(0);
   const y = useMotionValue(0);
 
-  const mouseXSpring = useSpring(x, { stiffness: 300, damping: 20 });
-  const mouseYSpring = useSpring(y, { stiffness: 300, damping: 20 });
+  const mouseXSpring = useSpring(x, { stiffness: 240, damping: 25 });
+  const mouseYSpring = useSpring(y, { stiffness: 240, damping: 25 });
 
-  const rotateX = useTransform(mouseYSpring, [-0.5, 0.5], ["10deg", "-10deg"]);
-  const rotateY = useTransform(mouseXSpring, [-0.5, 0.5], ["-10deg", "10deg"]);
+  const rotateX = useTransform(mouseYSpring, [-0.5, 0.5], [`${maxTilt}deg`, `-${maxTilt}deg`]);
+  const rotateY = useTransform(mouseXSpring, [-0.5, 0.5], [`-${maxTilt}deg`, `${maxTilt}deg`]);
 
   const handleMouseMove = (e: React.MouseEvent) => {
     if (!ref.current) return;
@@ -47,7 +55,7 @@ export default function TiltCard({ children, className = "" }: { children: React
         }}
         className={`relative w-full ${className}`}
       >
-        <div style={{ transform: "translateZ(20px)" }} className="h-full">
+        <div style={{ transform: "translateZ(8px)" }} className="h-full">
           {children}
         </div>
       </motion.div>
